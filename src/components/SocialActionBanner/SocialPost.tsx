@@ -91,7 +91,7 @@ https://lnkd.in/dpPkvv6Q`,
     id: 2,
     image: "/images/social/social-2.jpg",
     description:
-      "Technology is a powerful enabler. People make it meaningful.",
+      "Technology is a powerful enabler. People make it meaningful.True innovation happens when technology meets human creativity, strategic thinking, and a clear understanding of customer needs. By empowering people to explore new possibilities, businesses can transform ideas into meaningful experiences and sustainable growth.  ",
     time: "5d",
     followers: 590,
     likes: 96,
@@ -612,14 +612,13 @@ function PlatformSection({
 
       <div className="social-posts-grid">
 
-        {posts.map((post) => (
-          <PostCard
-            key={`${type}-${post.id}`}
-            post={post}
-            type={type}
-          />
-        ))}
-
+      {posts.map((post, index) => (
+  <PostCard
+    key={`${type}-${post.id}-${index}`}
+    post={post}
+    type={type}
+  />
+))}
       </div>
 
     </section>
