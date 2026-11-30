@@ -34,7 +34,7 @@ const linkedInPosts: SocialPost[] = [
     image: "/images/social/social-1.jpg",
     title: "Digital Fabric Consulting",
     description:
-      "Go-to-market strategy and brand positioning for a successful enterprise.",
+      "Gos-to-market strategy and brand positioning for a successful enterprise.",
     hashtags: "#DIGITALFABRIC® #business #growth",
     href: "#",
   },
@@ -64,7 +64,7 @@ const linkedInPosts: SocialPost[] = [
     image: "/images/social/social-4.jpg",
     title: "Digital Fabric Consulting",
     description:
-      "Go-to-market strategy and brand positioning for a successful enterprise.",
+      "Goes-to-market strategy and brand positioning for a successful enterprise.",
     hashtags: "#DIGITALFABRIC® #business #growth",
     href: "#",
   },

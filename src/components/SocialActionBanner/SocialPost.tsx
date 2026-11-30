@@ -47,13 +47,39 @@ type PostCardProps = {
 ========================================================= */
 
 const linkedInPosts: SocialPost[] = [
+
+  {
+    id: 1,
+    image: "/images/social/hysea.jpg",
+    description: `“Frontier Digital Enterprises (FDE): Transforming Service & Business Models in the Age of AI”
+HYSEA SME Growth Council | Knowledge Session
+
+HYSEA invites business leaders, CXOs and decision-makers from HYSEA member companies to an exclusive knowledge session on how AI is transforming traditional business and service models.
+
+Led by Mr. Ashwin Gaidhani, Founder & CEO, DIGITALFABRIC® CONSULTING and Industry Analyst, the session will explore how SMEs can move beyond effort-based execution to agile, AI-enabled operations, unlock new value streams and build competitive, future-ready enterprises.
+
+Date: Tuesday, December 1, 2026
+Time: 6:00 PM onwards...
+
+Exclusive to HYSEA member companies. Registration is mandatory and subject to approval. Seats are limited, with only one representative permitted per member company.
+
+Register now to secure your participation:
+https://lnkd.in/dpPkvv6Q`,
+    time: "2d",
+    followers: 590,
+    likes: 12,
+    comments: 6,
+    shares: 12,
+    link:
+      "https://www.linkedin.com/feed/update/urn:li:activity:7533134005270011904/",
+  },
   {
     id: 1,
     image: "/images/social/social-1.jpg",
     description:
       "Designing for what’s next means keeping people at the centre. Designing for what’s next means keeping people at the centre. Designing for what’s next means keeping people at the centre. Designing for what’s next means keeping people at the centre. Designing for what’s next means keeping people at the centre. Designing for what’s next means keeping people at the centre.",
     time: "2d",
-    followers: 12345,
+    followers: 590,
     likes: 128,
     comments: 6,
     shares: 12,
@@ -67,7 +93,7 @@ const linkedInPosts: SocialPost[] = [
     description:
       "Technology is a powerful enabler. People make it meaningful.",
     time: "5d",
-    followers: 12345,
+    followers: 590,
     likes: 96,
     comments: 4,
     shares: 9,
@@ -81,7 +107,7 @@ const linkedInPosts: SocialPost[] = [
     description:
       "Collaboration drives real change — onward, together.",
     time: "1w",
-    followers: 12345,
+    followers: 590,
     likes: 142,
     comments: 8,
     shares: 16,
@@ -95,7 +121,7 @@ const linkedInPosts: SocialPost[] = [
     description:
       "Go-to-market strategy and brand positioning for a successful enterprise.",
     time: "3d",
-    followers: 12345,
+    followers: 590,
     likes: 78,
     comments: 4,
     shares: 10,
@@ -109,7 +135,7 @@ const linkedInPosts: SocialPost[] = [
     description:
       "Strategic thinking, creativity and technology working together to create meaningful business growth.",
     time: "1w",
-    followers: 12345,
+    followers: 590,
     likes: 64,
     comments: 3,
     shares: 8,
@@ -123,7 +149,7 @@ const linkedInPosts: SocialPost[] = [
     description:
       "Building stronger enterprises through focused strategy, powerful brands and digital transformation.",
     time: "2w",
-    followers: 12345,
+    followers: 590,
     likes: 82,
     comments: 6,
     shares: 13,
@@ -146,7 +172,7 @@ const articlePosts: SocialPost[] = [
     description:
       "Why Building A Successful Enterprise AI Foundation Needs An Engineering Mindset",
     time: "3d",
-    followers: 12345,
+    followers: 590,
     likes: 78,
     comments: 4,
     shares: 10,
@@ -160,7 +186,7 @@ const articlePosts: SocialPost[] = [
     description:
       "Reasons Behind Enterprise AI Failures.",
     time: "1w",
-    followers: 1345,
+    followers: 590,
     likes: 64,
     comments: 3,
     shares: 8,
