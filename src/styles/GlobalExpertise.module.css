@@ -346,6 +346,39 @@
   text-align: center;
 }
 
+.researchFabricLogo {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.researchFabricLogo img {
+  display: block;
+  width: 175px;
+  height: auto;
+  object-fit: contain;
+}
+
+.researchFabricLogo img {
+  width: 175px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .researchFabricLogo {
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+
+  .researchFabricLogo img {
+    width: 135px;
+  }
+}
+
 /* =========================================
    TABLET
 ========================================= */

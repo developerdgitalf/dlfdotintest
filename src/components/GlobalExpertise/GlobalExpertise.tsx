@@ -1,8 +1,12 @@
+
 import styles from "../../styles/GlobalExpertise.module.css";
 
 export default function GlobalExpertise() {
   return (
-    <section className={styles.globalExpertise} id="global-expertise">
+    <section
+      className={styles.globalExpertise}
+      id="global-expertise"
+    >
       <div className={styles.container}>
 
         {/* =========================================
@@ -11,7 +15,6 @@ export default function GlobalExpertise() {
 
         <div className={styles.circles}>
 
-          {/* CIRCLE 1 - DOMAIN CONSULTANTS */}
           <div className={`${styles.circle} ${styles.circleOne}`}>
             <span>
               Domain
@@ -26,7 +29,6 @@ export default function GlobalExpertise() {
             </span>
           </div>
 
-          {/* CIRCLE 2 - BUSINESS LEADERS */}
           <div className={`${styles.circle} ${styles.circleTwo}`}>
             <span>
               Business
@@ -41,7 +43,6 @@ export default function GlobalExpertise() {
             </span>
           </div>
 
-          {/* CIRCLE 3 - INDUSTRY & TECHNOLOGY ANALYSTS */}
           <div className={`${styles.circle} ${styles.circleThree}`}>
             <span>
               Industry &
@@ -54,17 +55,32 @@ export default function GlobalExpertise() {
 
         </div>
 
+
         {/* =========================================
             RIGHT SIDE - GLOBAL STATISTICS
         ========================================= */}
 
         <div className={styles.stats}>
 
+          {/* RESEARCH FABRIC BRAND LOGO */}
+
+          <div className={styles.researchFabricLogo}>
+            <img
+              src="/images/ResearchFabric_logo.png"
+              alt="Research Fabric"
+            />
+          </div>
+
+
+          {/* LEADING REPORTS */}
+
           <p className={styles.leading}>
             Leading
           </p>
 
+
           <div className={styles.reportRow}>
+
             <span className={styles.number}>
               17+
             </span>
@@ -72,11 +88,14 @@ export default function GlobalExpertise() {
             <span className={styles.reportTitle}>
               Technology Reports
             </span>
+
           </div>
+
 
           {/* REGION BADGES */}
 
           <div className={styles.badges}>
+
             <div className={styles.badge}>
               APAC
             </div>
@@ -92,7 +111,9 @@ export default function GlobalExpertise() {
             <div className={styles.badge}>
               GLOBAL
             </div>
+
           </div>
+
 
           {/* MARKET BADGE */}
 
