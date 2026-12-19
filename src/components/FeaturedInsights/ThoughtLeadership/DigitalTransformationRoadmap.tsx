@@ -18,13 +18,8 @@ export default function DigitalTransformationRoadmap({
         <div className="digital-roadmap-left">
           <div className="digital-roadmap-text">
             <p>
-              We have seen the transformation of IT in the course of time that
-              has rechristened itself – Which is the natural trajectory as we
-              acknowledge it. The roadmap has been through the obvious
-              maturity of process – practice digitization and systems
-              modernization. Most of the tasks and activities that were manual
-              and system dependent and needed intervention. In due course
-              tools have automated or sophisticated.
+           The next frontier is not about digitizing everything we do. It is about discovering the intelligence within
+            everything we do and translating it into enterprise value.
             </p>
           </div>
         </div>

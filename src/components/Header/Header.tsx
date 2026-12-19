@@ -70,10 +70,7 @@ const navigation = [
         label: "Mindset Matters",
         href: "/featured-insights/mindset-matters",
       },
-      {
-        label: "Thought Leadership",
-        href: "/featured-insights/thought-leadership",
-      },
+      
       {
         label: "Articles & Papers",
         href: "/featured-insights/articles-papers",
