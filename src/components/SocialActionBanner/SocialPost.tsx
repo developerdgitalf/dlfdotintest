@@ -64,7 +64,7 @@ Time: 6:00 PM onwards...
 Exclusive to HYSEA member companies. Registration is mandatory and subject to approval. Seats are limited, with only one representative permitted per member company.
 
 Register now to secure your participation:
-[https://lnkd.in/dpPkvv6Q](https://lnkd.in/dpPkvv6Q),
+https://lnkd.in/dpPkvv6Q`,
     time: "2d",
     followers: 590,
     likes: 12,
