@@ -79,16 +79,17 @@ const navigation = [
         label: "Tech Handouts",
         href: "/featured-insights/tech-handouts",
       },
-       {
-        label: "New Age Tech",
-        href: "/knowledge-share/new-age-tech",
-      },
+       
     ],
   },
+
+
   {
     label: "Success Stories",
     href: "/case-studies",
   },
+  
+  
   {
     label: "Social Action",
     href: "/social-action",

@@ -14,6 +14,10 @@ import AnecdotalPerspective from "../../components/FeaturedInsights/ThoughtLeade
 
 import RedesignedITApproach from "../../components/FeaturedInsights/ThoughtLeadership/RedesignedITApproach";
 
+import NewAgeTechIntro from "../../components/KnowledgeShareHero/NewAgeTech/NewAgeTechIntro";
+
+import NewAgeTechnologyPerspective from "../../components/KnowledgeShareHero/NewAgeTech/NewAgeTechnologyPerspective";
+
 import Footer from "../../components/Footer/Footer";
 
 export default function FeaturedInsightsPage() {
@@ -58,6 +62,16 @@ and now we are here with a new way to doing things.`}
       <DigitalTransformationRoadmap />
       
       <RedesignedITApproach/>
+
+          <PageHeader
+        title=" NEW AGE TECHNOLOGIES"
+        description="It is important to understand the technology in the right perspective."
+       backgroundImage="/images/why-digital-fabric-hero-image-2.jpg"
+      />
+
+      <NewAgeTechIntro />
+
+      <NewAgeTechnologyPerspective />
       
             </section>
       

@@ -26,29 +26,38 @@ export default function NewAgeTechIntro({
 
         {/* BOTTOM CONTENT — LEFT TEXT / RIGHT IMAGE */}
 
-        <div className="new-age-tech-intro-row2 new-age-tech-row-bottom2">
-          <div className="new-age-tech-text new-age-tech-bottom-text">
-            <p>
-              The nature and characteristics of Infrastructure are
-              transforming towards a resilient and sustainable state. A good
-              example is the Blue Infrastructure (Cloud) moving into thin air
-              amplifying elasticity, performance power, and manageability of
-              technology CI’s. Similarly No-code approach to core software
-              programs by fast pacing solution delivery and reducing the skill
-              dependency. Grouping the available code from all purposed for a
-              specific action and Repurposing them in action blocks can
-              complete the desired activity. Cloud and No-code sport a great
-              synergy and seamless operability.
-            </p>
-          </div>
+<div className="new-age-tech-intro-row2 new-age-tech-row-bottom2">
 
-          <div className="new-age-tech-image">
-            <img
-              src={bottomImage}
-              alt="Technology infrastructure"
-            />
-          </div>
-        </div>
+  {/* LEFT CONTENT */}
+  <div className="new-age-tech-text new-age-tech-bottom-text">
+
+    <h2 className="technology-abstraction-title">
+      THE EVOLUTION OF TECHNOLOGY ABSTRACTION
+    </h2>
+
+    <p className="technology-abstraction-subtitle">
+      From programmable infrastructure to composable
+      applications and autonomous execution.
+    </p>
+
+    <p className="technology-abstraction-description">
+      Cloud abstracted infrastructure. Low-code and no-code
+      abstracted engineering complexity. Agentic AI is beginning
+      to abstract execution complexity.
+    </p>
+
+  </div>
+
+  {/* RIGHT IMAGE */}
+  <div className="new-age-tech-image">
+    <img
+      src={bottomImage}
+      alt="The evolution of technology abstraction"
+    />
+  </div>
+
+</div>
+
 
       </div>
     </section>
