@@ -17,18 +17,7 @@ export default function TIFrameworkPage() {
     <main>
       <Header />
 
-      <PageHeader
-        title=" NEW AGE TECHNOLOGIES"
-        description="It is important to understand the technology in the right perspective."
-       backgroundImage="/images/why-digital-fabric-hero-image-2.jpg"
-      />
-
-  
-
-      <NewAgeTechIntro />
-
-    
-<NewAgeTechnologyPerspective/>
+   
 
 
 { /*

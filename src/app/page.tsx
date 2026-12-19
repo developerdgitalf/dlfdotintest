@@ -2,7 +2,7 @@ import Header from "../components/Header/Header";
 import HeroVideo from "../components/Hero/HeroVideo";
 import Insights from "../components/Insights/Insights";
 import Strength from "../components/Strength/Strength";
-import HomePageWhoWeSection from "../components/WhoWeAre/HomePageWhoWeSection";
+import WhoWeAre from "../components/WhoWeAre/WhoWeAre";
 import SkyBottle from "../components/SkyJarSection/SkyBottle";
 import OurExpertise from "../components/OurExpertise/OurExpertise";
 import IndustriesEngagements from "../components/IndustriesEngagements/IndustriesEngagements";
@@ -18,7 +18,7 @@ export default function Home() {
       <Header />
       <HeroVideo />
       <Insights />
-       <HomePageWhoWeSection />
+      <WhoWeAre />
       
 <HomeVideo />
 
