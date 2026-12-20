@@ -18,11 +18,11 @@ export default function ServicesIntroduction() {
           <div className="services-introduction__content">
 
             <h3 id="services-introduction-title">
-                      We are seeing the new times that are bringing out new strengths in us and, at the same time, driving us to embrace the transformation mindset.
+                Transforming enterprise ambition into differentiated capabilities and sustainable business value.
   </h3>
  <br /><h3 id="services-introduction-title">
                <br />
-              The situation has proven that location and infrastructure are no more constraints to run business and leverage remote forms of support to enable enterprises to improvise their positioning and strategy.
+              Our ambition is to move enterprises from AI adoption to AI differentiation, from operational efficiency to strategic advantage, and from digital transformation to continuous business reinvention.
             </h3>
 
 
