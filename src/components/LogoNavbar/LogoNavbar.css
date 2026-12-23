@@ -50,7 +50,7 @@
 
 .clients-heading h2 {
   color: #101d36;
-  font-size: clamp(32px, 5vw, 54px);
+  font-size: clamp(32px, 5vw, 44px);
   font-weight: 750;
   line-height: 1.15;
   letter-spacing: -2px;
