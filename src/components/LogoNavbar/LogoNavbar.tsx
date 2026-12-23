@@ -3,6 +3,14 @@ import Image from "next/image";
 import "./LogoNavbar.css";
 
 const clientLogos = [
+
+     {
+    name: "NASSCOM",
+    src: "/images/Clients/nasscom_logo.webp",
+    width: 250,
+    height: 110,
+    designation: "RESEARCH PARTNER",
+  },
   {
     name: "HYSEA",
     src: "/images/Clients/hysea_logo.jpg",
@@ -10,13 +18,7 @@ const clientLogos = [
     height: 110,
     designation: "KNOWLEDGE PARTNER",
   },
-  {
-    name: "NASSCOM",
-    src: "/images/Clients/nasscom_logo.webp",
-    width: 250,
-    height: 110,
-    designation: "RESEARCH PARTNER",
-  },
+ 
   {
     name: "T-Hub",
     src: "/images/Clients/T-Hub_Logo.png",
