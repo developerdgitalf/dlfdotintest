@@ -8,6 +8,7 @@ import OurExpertise from "../components/OurExpertise/OurExpertise";
 import IndustriesEngagements from "../components/IndustriesEngagements/IndustriesEngagements";
 import GlobalExpertise from "../components/GlobalExpertise/GlobalExpertise";
 import TransformationCTA from "../components/TransformationCTA/TransformationCTA";
+import LogoNavbar from "../components/LogoNavbar/LogoNavbar";
 import HomeVideo from "../components/video/HomeVideo";
 import Footer from "../components/Footer/Footer";
 
@@ -18,10 +19,11 @@ export default function Home() {
       <Header />
       <HeroVideo />
       <Insights />
+      <LogoNavbar />
       <WhoWeAre />
       
 <HomeVideo />
-
+   
       <Strength />
       <SkyBottle />
       <OurExpertise />

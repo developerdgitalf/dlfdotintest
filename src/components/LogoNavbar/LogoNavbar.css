@@ -1,0 +1,276 @@
+
+/* =========================================
+   CLIENTS SECTION
+========================================= */
+
+.clients-section {
+  width: 100%;
+  padding: 60px 20px 20px 20px ;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.clients-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.clients-heading {
+  text-align: center;
+  margin-bottom: 75px;
+}
+
+.clients-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.clients-label span {
+  width: 80px;
+  height: 2px;
+  background: #16465a;
+}
+
+.clients-label p {
+  color: #1686a6;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.clients-heading h2 {
+  color: #101d36;
+  font-size: clamp(32px, 5vw, 54px);
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+}
+
+.clients-description {
+  color: #747b85;
+  font-size: clamp(16px, 2vw, 25px);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* =========================================
+   HORIZONTAL CLIENT LOGOS
+========================================= */
+
+.clients-logos {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.client-logo-wrapper {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 15px 25px;
+  gap: 16px;
+}
+
+/* LOGO CONTAINER */
+
+.client-logo {
+  width: 100%;
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.client-logo-image {
+  width: 100%;
+  max-width: 260px;
+  height: 110px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.client-logo-wrapper:hover .client-logo-image {
+  transform: scale(1.05);
+}
+
+/* =========================================
+   PARTNER DESIGNATION
+========================================= */
+
+.client-designation {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  color: #17475a;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+
+  margin: 0;
+  padding: 0 5px;
+}
+
+/* =========================================
+   VERTICAL DIVIDERS
+========================================= */
+
+.client-divider {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 2px;
+  height: 105px;
+
+  background: #dfe3e6;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .clients-section {
+    padding: 70px 4%;
+  }
+
+  .clients-heading {
+    margin-bottom: 50px;
+  }
+
+  .clients-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 35px;
+  }
+
+  .client-logo-wrapper {
+    padding: 15px 20px;
+    gap: 12px;
+  }
+
+  .client-divider {
+    display: none;
+  }
+
+  .client-logo {
+    height: 120px;
+  }
+
+  .client-logo-image {
+    max-width: 230px;
+  }
+
+  .client-designation {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 520px) {
+  .clients-section {
+    padding: 55px 20px;
+  }
+
+  .clients-heading {
+    margin-bottom: 35px;
+  }
+
+  .clients-label {
+    gap: 12px;
+  }
+
+  .clients-label span {
+    width: 35px;
+  }
+
+  .clients-label p {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+  }
+
+  .clients-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    line-height: 1.2;
+  }
+
+  .clients-description {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .clients-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 20px;
+  }
+
+  .client-logo-wrapper {
+    padding: 10px 5px;
+    gap: 10px;
+  }
+
+  .client-logo {
+    height: 100px;
+  }
+
+  .client-logo-image {
+    max-width: 155px;
+    height: 80px;
+  }
+
+  .client-designation {
+    min-height: 38px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .clients-section {
+    padding: 45px 15px;
+  }
+
+  .clients-heading h2 {
+    font-size: 27px;
+  }
+
+  .client-logo-image {
+    max-width: 135px;
+    height: 70px;
+  }
+
+  .client-designation {
+    font-size: 9px;
+  }
+}
